@@ -1,0 +1,22 @@
+2026-08-06 22:09:24,109 | INFO | ======================================================================
+2026-08-06 22:09:24,109 | INFO | Chunking Pipeline Started
+2026-08-06 22:09:24,110 | INFO | ======================================================================
+2026-08-06 22:09:24,110 | INFO | ======================================================================
+2026-08-06 22:09:24,110 | INFO | Processing TRAIN
+2026-08-06 22:09:34,642 | INFO | Metadata Saved : D:\GOVIND\Goal\MACHINE_LEARNING\Hb-PPG-XAI\data\processed\train\chunk_metadata.csv
+2026-08-06 22:09:34,643 | INFO | Report Saved : D:\GOVIND\Goal\MACHINE_LEARNING\Hb-PPG-XAI\data\processed\train\chunking_report.txt
+2026-08-06 22:09:34,643 | INFO | TRAIN Completed
+2026-08-06 22:09:34,671 | INFO | ======================================================================
+2026-08-06 22:09:34,672 | INFO | Processing VALIDATION
+2026-08-06 22:09:36,968 | INFO | Metadata Saved : D:\GOVIND\Goal\MACHINE_LEARNING\Hb-PPG-XAI\data\processed\validation\chunk_metadata.csv
+2026-08-06 22:09:36,968 | INFO | Report Saved : D:\GOVIND\Goal\MACHINE_LEARNING\Hb-PPG-XAI\data\processed\validation\chunking_report.txt
+2026-08-06 22:09:36,969 | INFO | VALIDATION Completed
+2026-08-06 22:09:36,970 | INFO | ======================================================================
+2026-08-06 22:09:36,970 | INFO | Processing TEST
+2026-08-06 22:09:39,393 | INFO | Metadata Saved : D:\GOVIND\Goal\MACHINE_LEARNING\Hb-PPG-XAI\data\processed\test\chunk_metadata.csv
+2026-08-06 22:09:39,393 | INFO | Report Saved : D:\GOVIND\Goal\MACHINE_LEARNING\Hb-PPG-XAI\data\processed\test\chunking_report.txt
+2026-08-06 22:09:39,393 | INFO | TEST Completed
+2026-08-06 22:09:39,394 | INFO | ======================================================================
+2026-08-06 22:09:39,394 | INFO | Chunking Pipeline Finished
+2026-08-06 22:09:39,394 | INFO | Total Time : 15.29 sec
+2026-08-06 22:09:39,394 | INFO | ======================================================================

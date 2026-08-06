@@ -1,0 +1,7 @@
+import pandas as pd
+
+for split in ["train", "validation", "test"]:
+    df = pd.read_csv(f"data/processed/{split}/ml_dataset.csv")
+
+    print(f"\n{split.upper()}")
+    print(df["hemoglobin"].describe())
